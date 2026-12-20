@@ -1,0 +1,26 @@
+---
+description: Tag blog sentences and paragraphs written by the AI with ai_text
+alwaysApply: true
+---
+
+# AI-written sentences and paragraphs
+
+When you create or edit a post in this blog, tag any sentence or paragraph you write.
+
+- If you add or compose one or more sentences, include the tag `ai_text` with the post’s other tags.
+- The same applies to whole paragraphs. A sentence is enough.
+- Do not add `ai_text` when the user supplied the wording and you only save it, format it, or attach their picture.
+- A title or quotation the user dictated, with no sentence added by you, does not get `ai_text`.
+- Keep `ai_text` when you later edit an AI-written sentence. Remove it only when the post no longer contains one.
+
+Send each piece as its own segment so the page can show `ai_text` beside it. Set `ai` to true only on sentences or paragraphs you wrote.
+
+```json
+{
+  "segments": [
+    { "text": "\"Becoming Earth\"", "ai": false },
+    { "text": "The cover is crowded with plants.", "ai": true }
+  ],
+  "tags": ["reading"]
+}
+```

@@ -1,0 +1,165 @@
+[
+  {
+    "id": "a37af98ca83a0bce",
+    "createdAt": "2026-12-18T16:42:41.958Z",
+    "updatedAt": "2026-12-18T23:18:55.000Z",
+    "text": "\"Becoming Earth\"\n\n- building computer science software for non-cs engineers? [ current day note : like Julia ? ]\n-- educational or Spore-like user interfaces\n- static variables for mineral and geode compositions [ Earth ]\n- evolution\n- if able to use/learn grapics software * ie UnrealEngine\n- *geomicrobiologists [ p.17 ]",
+    "tags": [
+      "reading"
+    ],
+    "segments": [
+      {
+        "text": "\"Becoming Earth\"",
+        "ai": false
+      },
+      {
+        "text": "- building computer science software for non-cs engineers? [ current day note : like Julia ? ]\n-- educational or Spore-like user interfaces\n- static variables for mineral and geode compositions [ Earth ]\n- evolution\n- if able to use/learn grapics software * ie UnrealEngine\n- *geomicrobiologists [ p.17 ]",
+        "ai": false
+      }
+    ],
+    "images": [
+      {
+        "id": "b4e9488e5c2d3753",
+        "filename": "b4e9488e5c2d3753.jpg"
+      }
+    ]
+  },
+  {
+    "id": "0842195806fdd453",
+    "createdAt": "2026-12-18T16:31:47.000Z",
+    "updatedAt": "2026-12-18T16:31:47.000Z",
+    "text": "first Grok Build post",
+    "tags": [],
+    "segments": [
+      {
+        "text": "first Grok Build post",
+        "ai": false
+      }
+    ],
+    "images": [
+      {
+        "id": "d2620d3e2fa97f61",
+        "filename": "d2620d3e2fa97f61.jpg"
+      }
+    ]
+  },
+  {
+    "id": "7f1a6f74f9a32d9e",
+    "createdAt": "2026-12-18T21:57:59.340Z",
+    "updatedAt": "2026-12-18T22:00:45.000Z",
+    "text": "September 2026 Reading : \"A Planet to Win\"",
+    "tags": [
+      "reading"
+    ],
+    "segments": [
+      {
+        "text": "September 2026 Reading : \"A Planet to Win\"",
+        "ai": false
+      }
+    ],
+    "images": [
+      {
+        "id": "84a20fbce7af746d",
+        "filename": "84a20fbce7af746d.jpg"
+      }
+    ]
+  },
+  {
+    "id": "3a5ac5b804832c6e",
+    "createdAt": "2026-12-18T22:05:24.563Z",
+    "updatedAt": "2026-12-19T13:26:39.942Z",
+    "text": "October 2026 Reading: \"Recomposed\", \"Sustainability\"",
+    "tags": [
+      "reading",
+      "climate"
+    ],
+    "segments": [
+      {
+        "text": "October 2026 Reading: \"Recomposed\", \"Sustainability\"",
+        "ai": false
+      }
+    ],
+    "images": [
+      {
+        "id": "205fcb500d780db9",
+        "filename": "205fcb500d780db9.jpg"
+      },
+      {
+        "id": "5867beff13bea8ab",
+        "filename": "5867beff13bea8ab.jpg"
+      }
+    ]
+  },
+  {
+    "id": "d2bc8f6c7fd45ca6",
+    "createdAt": "2026-12-19T13:01:15.222Z",
+    "updatedAt": "2026-12-19T13:26:22.696Z",
+    "text": "Previous Open Source Work : 2023-2025 : NRECA\n\nomf.coop",
+    "tags": [
+      "software engineer",
+      "green energy"
+    ],
+    "segments": [
+      {
+        "text": "Previous Open Source Work : 2023-2025 : NRECA",
+        "ai": false
+      },
+      {
+        "text": "omf.coop",
+        "ai": false
+      }
+    ],
+    "images": [
+      {
+        "id": "41372bbc13fc90eb",
+        "filename": "41372bbc13fc90eb.png"
+      }
+    ]
+  },
+  {
+    "id": "8c5bd0da4977cd56",
+    "createdAt": "2026-12-19T13:25:45.908Z",
+    "updatedAt": "2026-12-20T22:24:37.000Z",
+    "text": "November 2026 Codecademy Courses : \nIntro to LLMs, Intro to Generative AI",
+    "tags": [
+      "coding"
+    ],
+    "segments": [
+      {
+        "text": "November 2026 Codecademy Courses : \nIntro to LLMs, Intro to Generative AI",
+        "ai": false
+      }
+    ],
+    "images": [
+      {
+        "id": "c8fb66ee83d628db",
+        "filename": "c8fb66ee83d628db.png"
+      }
+    ]
+  },
+  {
+    "id": "ebbcc2f6c8669bcf",
+    "createdAt": "2026-12-20T22:32:21.000Z",
+    "updatedAt": "2026-12-20T22:32:21.000Z",
+    "text": "GitHub profile\n\nThis GitHub profile for lilycatolson shows repositories including Protection-settings-optimizer, climate-job-database, ballbot-project, parking-lot-api, and cnn-project.",
+    "tags": [
+      "ai_text"
+    ],
+    "segments": [
+      {
+        "text": "GitHub profile",
+        "ai": true
+      },
+      {
+        "text": "This GitHub profile for lilycatolson shows repositories including Protection-settings-optimizer, climate-job-database, ballbot-project, parking-lot-api, and cnn-project.",
+        "ai": true
+      }
+    ],
+    "images": [
+      {
+        "id": "001cba4483d90ead",
+        "filename": "001cba4483d90ead.png"
+      }
+    ]
+  }
+]
