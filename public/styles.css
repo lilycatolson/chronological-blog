@@ -368,6 +368,17 @@ button,
   cursor: zoom-in;
 }
 
+.post[data-id="ebbcc2f6c8669bcf"] .gallery {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.post[data-id="ebbcc2f6c8669bcf"] .gallery img {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  max-height: none;
+}
+
 .remove-shot {
   position: absolute;
   top: 6px;
@@ -554,4 +565,5 @@ textarea:focus-visible,
   .composer-actions { align-items: stretch; flex-direction: column; }
   .gallery { grid-template-columns: 1fr; }
   .gallery img { max-height: 420px; }
+  .post[data-id="ebbcc2f6c8669bcf"] .gallery img { max-height: none; }
 }
