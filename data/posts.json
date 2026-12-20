@@ -161,5 +161,25 @@
         "filename": "001cba4483d90ead.png"
       }
     ]
+  },
+  {
+    "id": "7331c2cf1777a9b9",
+    "createdAt": "2026-12-20T23:25:09.086Z",
+    "updatedAt": "2026-12-20T23:25:09.086Z",
+    "text": "Climatebase\n\nClimate jobs and climate organizations are listed at https://climatebase.org.",
+    "tags": [
+      "ai_text"
+    ],
+    "segments": [
+      {
+        "text": "Climatebase",
+        "ai": true
+      },
+      {
+        "text": "Climate jobs and climate organizations are listed at https://climatebase.org.",
+        "ai": true
+      }
+    ],
+    "images": []
   }
 ]
