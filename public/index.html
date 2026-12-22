@@ -2,7 +2,7 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>Chronological Blog</title>
     <script>
       (function () {
@@ -34,11 +34,30 @@
     <link rel="stylesheet" href="/styles.css" />
   </head>
   <body>
+    <div class="shell">
+    <nav id="timeline" class="timeline" aria-label="Days" hidden>
+      <div class="timeline-track">
+        <div class="timeline-spine"></div>
+        <div class="timeline-now" aria-hidden="true">
+          <span class="timeline-now-label"></span>
+          <span class="timeline-now-mark"></span>
+        </div>
+        <div class="timeline-days"></div>
+      </div>
+    </nav>
     <div class="app">
       <header class="mast">
         <div class="mast-top">
-          <p class="kicker">Private log</p>
+          <p class="kicker">
+            <svg class="kicker-earth" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <circle cx="12" cy="12" r="9"/>
+              <path d="M3 12h18"/>
+              <path d="M12 3a13.5 13.5 0 0 1 0 18 13.5 13.5 0 0 1 0-18"/>
+            </svg>
+            Private log
+          </p>
           <div class="mast-toggles">
+          <button class="command-open" type="button">Commands</button>
           <button class="palette-toggle" type="button" aria-label="Blue background" aria-pressed="false">
             <svg class="palette-toggle__tree" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M12 22v-6"/>
@@ -62,8 +81,20 @@
           </div>
         </div>
         <h1>Chronological Blog</h1>
-        <p class="lede">Entries stay on this computer, newest first, with the time you published them. I work in green energy. The reading spans climate science, energy, and climate policy.</p>
+        <p class="lede">Entries stay on this computer, newest first, with the time you published them. I work in green energy. The reading spans climate science, energy, and climate policy. I also keep notes on software engineering.</p>
+        <div class="now-reading" id="now-reading">
+          <p class="now-reading-label">Currently reading</p>
+          <ul class="now-reading-list" id="now-reading-list"></ul>
+          <button class="text-btn" id="now-reading-add" type="button">Add a book</button>
+          <p class="form-error" id="now-reading-error" hidden></p>
+        </div>
         <div id="tag-tabs" class="tag-tabs" role="tablist" aria-label="Tags"></div>
+        <form class="search" role="search">
+          <label class="sr-only" for="entry-search">Search entries and tags</label>
+          <input id="entry-search" type="search" placeholder="Search entries and tags" autocomplete="off" spellcheck="false" enterkeyhint="search" />
+          <kbd class="search-key" aria-hidden="true">/</kbd>
+          <button class="search-clear" type="button" hidden aria-label="Clear search">×</button>
+        </form>
       </header>
 
       <section class="composer" aria-labelledby="composer-title">
@@ -74,7 +105,7 @@
         <label class="sr-only" for="draft-text">Entry text</label>
         <textarea
           id="draft-text"
-          rows="6"
+          rows="3"
           placeholder="Write what you want to remember. Pictures can go with it."
         ></textarea>
         <label class="tag-field">
@@ -82,18 +113,33 @@
           <input id="draft-tags" type="text" aria-labelledby="tags-label" placeholder="Tags, separated by commas" />
         </label>
         <div id="draft-previews" class="previews" hidden></div>
+        <div id="draft-drop" class="drop-target">Drop pictures here</div>
         <p id="composer-error" class="form-error" hidden></p>
         <div class="composer-actions">
-          <label class="file-btn">
-            Add pictures
-            <input id="draft-files" type="file" accept="image/*" multiple />
-          </label>
+          <div class="composer-tools">
+            <label class="file-btn">
+              Add pictures
+              <input id="draft-files" type="file" accept="image/*,.heic,.heif" multiple />
+            </label>
+            <button id="find-cover" type="button" class="file-btn">Find a cover</button>
+          </div>
           <button id="publish" type="button">Publish</button>
         </div>
       </section>
 
+      <section id="year-map" class="year-map" hidden></section>
       <main id="feed" aria-live="polite"></main>
     </div>
+    </div>
+    <div id="commands" class="commands" hidden>
+      <div class="commands-panel" role="dialog" aria-modal="true" aria-labelledby="command-label">
+        <label id="command-label" class="sr-only" for="command-input">Commands</label>
+        <input id="command-input" type="text" placeholder="Jump, filter, or switch" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="true" aria-controls="command-list" />
+        <ul id="command-list" class="commands-list" role="listbox"></ul>
+        <p class="commands-hint"><kbd>↑↓</kbd> move <kbd>enter</kbd> run <kbd>esc</kbd> close</p>
+      </div>
+    </div>
+    <button class="back-to-top" id="back-to-top" type="button" hidden>Back to top</button>
     <script src="/app.js"></script>
   </body>
 </html>

@@ -2,10 +2,11 @@
   {
     "id": "a37af98ca83a0bce",
     "createdAt": "2026-12-18T16:42:41.958Z",
-    "updatedAt": "2026-12-18T23:18:55.000Z",
-    "text": "\"Becoming Earth\"\n\n- building computer science software for non-cs engineers? [ current day note : like Julia ? ]\n-- educational or Spore-like user interfaces\n- static variables for mineral and geode compositions [ Earth ]\n- evolution\n- if able to use/learn grapics software * ie UnrealEngine\n- *geomicrobiologists [ p.17 ]",
+    "updatedAt": "2026-12-22T01:01:04.000Z",
+    "text": "\"Becoming Earth\"\n\n\"Life does not merely exist on Earth—life is Earth.\" — Ferris Jabr\n\n[ project ideas ] \n- building computer science software for non-cs engineers? [ current day note : like Julia ? ]\n-- educational or Spore-like user interfaces\n- static variables for mineral and geode compositions [ Earth ]\n- evolution\n- if able to use/learn grapics software * ie UnrealEngine\n- *geomicrobiologists [ p.17 ]",
     "tags": [
-      "reading"
+      "reading",
+      "ai_text"
     ],
     "segments": [
       {
@@ -13,7 +14,11 @@
         "ai": false
       },
       {
-        "text": "- building computer science software for non-cs engineers? [ current day note : like Julia ? ]\n-- educational or Spore-like user interfaces\n- static variables for mineral and geode compositions [ Earth ]\n- evolution\n- if able to use/learn grapics software * ie UnrealEngine\n- *geomicrobiologists [ p.17 ]",
+        "text": "\"Life does not merely exist on Earth—life is Earth.\" — Ferris Jabr",
+        "ai": true
+      },
+      {
+        "text": "[ project ideas ] \n- building computer science software for non-cs engineers? [ current day note : like Julia ? ]\n-- educational or Spore-like user interfaces\n- static variables for mineral and geode compositions [ Earth ]\n- evolution\n- if able to use/learn grapics software * ie UnrealEngine\n- *geomicrobiologists [ p.17 ]",
         "ai": false
       }
     ],
@@ -46,15 +51,20 @@
   {
     "id": "7f1a6f74f9a32d9e",
     "createdAt": "2026-12-18T21:57:59.340Z",
-    "updatedAt": "2026-12-18T22:00:45.000Z",
-    "text": "September 2026 Reading : \"A Planet to Win\"",
+    "updatedAt": "2026-12-22T01:01:04.000Z",
+    "text": "September 2026 Reading : \"A Planet to Win\"\n\n\"An effective Green New Deal is also a radical Green New Deal.\" — Kate Aronoff, Alyssa Battistoni, Daniel Aldana Cohen, and Thea Riofrancos",
     "tags": [
-      "reading"
+      "reading",
+      "ai_text"
     ],
     "segments": [
       {
         "text": "September 2026 Reading : \"A Planet to Win\"",
         "ai": false
+      },
+      {
+        "text": "\"An effective Green New Deal is also a radical Green New Deal.\" — Kate Aronoff, Alyssa Battistoni, Daniel Aldana Cohen, and Thea Riofrancos",
+        "ai": true
       }
     ],
     "images": [
@@ -67,16 +77,25 @@
   {
     "id": "3a5ac5b804832c6e",
     "createdAt": "2026-12-18T22:05:24.563Z",
-    "updatedAt": "2026-12-19T13:26:39.942Z",
-    "text": "October 2026 Reading: \"Recomposed\", \"Sustainability\"",
+    "updatedAt": "2026-12-22T01:01:04.000Z",
+    "text": "October 2026 Reading: \"Recomposed\", \"Sustainability\"\n\n\"Our burning desire to do whatever we can to help solve the crisis can be satisfyingly quenched within the confines of the economy that has itself begotten the crisis.\" — Kyle Devine\n\n\"The basic premise of sustainability is that Earth's resources cannot be used, depleted, and damaged indefinitely.\" — Kent E. Portney",
     "tags": [
       "reading",
-      "climate"
+      "climate",
+      "ai_text"
     ],
     "segments": [
       {
         "text": "October 2026 Reading: \"Recomposed\", \"Sustainability\"",
         "ai": false
+      },
+      {
+        "text": "\"Our burning desire to do whatever we can to help solve the crisis can be satisfyingly quenched within the confines of the economy that has itself begotten the crisis.\" — Kyle Devine",
+        "ai": true
+      },
+      {
+        "text": "\"The basic premise of sustainability is that Earth's resources cannot be used, depleted, and damaged indefinitely.\" — Kent E. Portney",
+        "ai": true
       }
     ],
     "images": [
@@ -140,9 +159,11 @@
   {
     "id": "ebbcc2f6c8669bcf",
     "createdAt": "2026-12-20T22:32:21.000Z",
-    "updatedAt": "2026-12-20T22:32:21.000Z",
-    "text": "GitHub profile\n\nThis GitHub profile for lilycatolson shows repositories including Protection-settings-optimizer, climate-job-database, ballbot-project, parking-lot-api, and cnn-project.",
+    "updatedAt": "2026-12-21T16:50:13.883Z",
+    "text": "GitHub profile\n\nThis GitHub profile for lilycatolson shows repositories including Protection-settings-optimizer, climate-job-database, ballbot-project, parking-lot-api, and cnn-project. [non-ai] It includes both repositories related to my previous work, and private personal projects.",
     "tags": [
+      "coding",
+      "software engineer",
       "ai_text"
     ],
     "segments": [
@@ -151,8 +172,8 @@
         "ai": true
       },
       {
-        "text": "This GitHub profile for lilycatolson shows repositories including Protection-settings-optimizer, climate-job-database, ballbot-project, parking-lot-api, and cnn-project.",
-        "ai": true
+        "text": "This GitHub profile for lilycatolson shows repositories including Protection-settings-optimizer, climate-job-database, ballbot-project, parking-lot-api, and cnn-project. [non-ai] It includes both repositories related to my previous work, and private personal projects.",
+        "ai": false
       }
     ],
     "images": [
@@ -165,9 +186,11 @@
   {
     "id": "7331c2cf1777a9b9",
     "createdAt": "2026-12-20T23:25:09.086Z",
-    "updatedAt": "2026-12-20T23:25:09.086Z",
+    "updatedAt": "2026-12-21T16:58:22.135Z",
     "text": "Climatebase\n\nClimate jobs and climate organizations are listed at https://climatebase.org.",
     "tags": [
+      "climate",
+      "software engineer",
       "ai_text"
     ],
     "segments": [
@@ -180,6 +203,67 @@
         "ai": true
       }
     ],
-    "images": []
+    "images": [
+      {
+        "id": "e5c3a0a0bea34c26",
+        "filename": "e5c3a0a0bea34c26.png"
+      }
+    ]
+  },
+  {
+    "id": "a33c429d5501aecf",
+    "createdAt": "2026-12-22T01:27:23.091Z",
+    "updatedAt": "2026-12-22T22:26:42.168Z",
+    "text": "Green energy software engineer career\n\nI am currently job searching for a green energy software role. Previously, I was a Lead Software Engineer at NRECA, from July 2023 to August 2025, coding in Python for MG-RAVENS work with Los Alamos and NREL. We planned microgrids with renewable mixes and resilience, and it became microgridPlan in the Open Modeling Framework.\n\nI also built a Julia solver for NREL’s REopt.jl, turned Sandia’s Protection Settings Optimizer into a Python package, and tested the tools on all platforms ( Windows, Linux, MacOS )\n\nBefore that, I was a software engineer at Leidos. I studied computer science at Carnegie Mellon, with a minor in business administration. The cooperative modeling work is on omf.coop.\nI really value companies that are a force for good and helping people, so that is why working at NRECA was very important to me.",
+    "tags": [
+      "green energy",
+      "software engineer"
+    ],
+    "segments": [
+      {
+        "text": "Green energy software engineer career",
+        "ai": false
+      },
+      {
+        "text": "I am currently job searching for a green energy software role. Previously, I was a Lead Software Engineer at NRECA, from July 2023 to August 2025, coding in Python for MG-RAVENS work with Los Alamos and NREL. We planned microgrids with renewable mixes and resilience, and it became microgridPlan in the Open Modeling Framework.",
+        "ai": false
+      },
+      {
+        "text": "I also built a Julia solver for NREL’s REopt.jl, turned Sandia’s Protection Settings Optimizer into a Python package, and tested the tools on all platforms ( Windows, Linux, MacOS )",
+        "ai": false
+      },
+      {
+        "text": "Before that, I was a software engineer at Leidos. I studied computer science at Carnegie Mellon, with a minor in business administration. The cooperative modeling work is on omf.coop.\nI really value companies that are a force for good and helping people, so that is why working at NRECA was very important to me.",
+        "ai": false
+      }
+    ],
+    "images": [
+      {
+        "id": "7b110392dc43c0ba",
+        "filename": "7b110392dc43c0ba.png"
+      }
+    ]
+  },
+  {
+    "id": "32d34ff861a47709",
+    "createdAt": "2026-12-22T15:39:11.690Z",
+    "updatedAt": "2026-12-22T23:17:33.972Z",
+    "text": "Current favorite agentic AI coding platform : Grok Build",
+    "tags": [
+      "coding",
+      "software engineer"
+    ],
+    "segments": [
+      {
+        "text": "Current favorite agentic AI coding platform : Grok Build",
+        "ai": false
+      }
+    ],
+    "images": [
+      {
+        "id": "384d76131c81fa74",
+        "filename": "384d76131c81fa74.jpg"
+      }
+    ]
   }
 ]
